@@ -1,0 +1,11 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: Workload
+metadata:
+  name: my-demo-app
+spec:
+  endpoints:
+    http:
+      port: 80
+      type: HTTP
+      visibility:
+        - external
